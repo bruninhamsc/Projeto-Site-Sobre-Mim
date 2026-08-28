@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio Pixel</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="window window-red" id="profile-window">
+            <div class="window-header">
+                <h3>BRUNA'S PORTFOLIO.EXE</h3>
+                <div class="window-controls">
+                    <span class="control-btn minimize"></span>
+                    <span class="control-btn close"></span>
+                </div>
+            </div>
+            <div class="window-body">
+                <div class="filmstrip">
+                    <img src="perfil.png" alt="[Seu Nome] - Perfil" class="perfil-img">
+                </div>
+                <p>Olá, eu sou [Seu Nome]. Bem-vindo!</p>
+                <button id="theme-toggle">MUDAR TEMA</button>
+            </div>
+        </div>
+
+        <div class="window window-red" id="programs-window">
+            <div class="window-header">
+                <h3>INSTALLED PROGRAMS</h3>
+                <div class="window-controls">
+                    <span class="control-btn minimize"></span>
+                    <span class="control-btn close"></span>
+                </div>
+            </div>
+            <div class="window-body">
+                <div class="program-list">
+                    <h4>Software List</h4>
+                    <ul>
+                        <li>Photoshop</li>
+                        <li>Figma</li>
+                        <li>Aseprite</li>
+                    </ul>
+                </div>
+                <div class="spotify-card">
+                    <h4>Spotify</h4>
+                    <p>Música/Banda Favorita: [Sua Favorita]</p>
+                </div>
+                <div class="about-me">
+                    <h4>About Me</h4>
+                    <p>Uma breve descrição sobre você, seu estilo retro e moderno, etc.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="window window-red" id="favorites-window">
+            <div class="window-header">
+                <h3>Coisas Favoritas</h3>
+                <div class="window-controls">
+                    <span class="control-btn minimize"></span>
+                    <span class="control-btn close"></span>
+                </div>
+            </div>
+            <div class="window-body">
+                <div class="index-card card-musica">
+                    <h4>Música/Banda</h4>
+                    <img src="musica.png" alt="Banda Favorita" class="fav-img">
+                </div>
+                <div class="index-card card-filme">
+                    <h4>Filme/Série</h4>
+                    <p>Escreva o título aqui</p>
+                </div>
+                <div class="index-card card-hobby">
+                    <h4>Hobby</h4>
+                    <p>Escreva o hobby aqui</p>
+                </div>
+                <div class="index-card card-foto">
+                    <h4>Sua Foto Favorita</h4>
+                    <img src="favorita.png" alt="Foto Favorita" class="fav-img">
+                </div>
+            </div>
+        </div>
+
+        <div class="window window-red" id="connect-window">
+            <div class="window-header">
+                <h3>CONNECT.EXE</h3>
+                <div class="window-controls">
+                    <span class="control-btn minimize"></span>
+                    <span class="control-btn close"></span>
+                </div>
+            </div>
+            <div class="window-body">
+                <div class="terminal-contact">
+                    <pre>Contact ....<br>Email: [seu@email]<br>Linkedin: [link]<br>Instagram: [@seuusuario]</pre>
+                </div>
+                <form id="contact-form">
+                    <textarea placeholder="Mande uma mensagem"></textarea>
+                    <button type="submit">Enviar</button>
+                </form>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
